@@ -1,5 +1,7 @@
-override CC=arm-linux-gnueabihf-gcc
-override CXX=arm-linux-gnueabihf-g++
+override CC=aarch64-linux-gnu-gcc
+# override CC=clang
+override CXX=aarch64-linux-gnu-g++
+# override CC=clang++
 ASSEMBLER=$(CC)
 CPPFLAGS=--sysroot /sysroot -I/sysroot/usr/local/include
 LDFLAGS=-L/sysroot/usr/lib -L/sysroot/usr/local/lib -static
