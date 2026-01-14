@@ -25,7 +25,7 @@ ssh $BBB_ADDRESS "cd Bela && git checkout tmp"
 # pasm
 cd /tmp/
 git clone https://github.com/giuliomoro/am335x_pru_package
-cd am335x_pru_package/pru_sw/utils/pasm_source 
-./linuxbuild 
-cp ../pasm /usr/local/bin 
+cd am335x_pru_package/pru_sw/utils/pasm_source
+./linuxbuild
+cp ../pasm /usr/local/bin
 rm -rf /tmp/am335x_pru_package

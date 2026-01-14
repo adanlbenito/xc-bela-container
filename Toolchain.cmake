@@ -1,12 +1,14 @@
 
 # targets
 set(CMAKE_SYSTEM_NAME Linux)
-set(CMAKE_SYSTEM_PROCESSOR armv7a)
+set(CMAKE_SYSTEM_PROCESSOR cortex-a53)
 set(triple arm-linux-gnueabihf)
 
 # compiler settings
-set(CMAKE_C_COMPILER /usr/bin/arm-linux-gnueabihf-gcc CACHE INTERNAL "")
-set(CMAKE_CXX_COMPILER /usr/bin/arm-linux-gnueabihf-g++ CACHE INTERNAL "")
+set(CMAKE_C_COMPILER /usr/bin/aarch64-linux-gnu-gcc CACHE INTERNAL "")
+#set(CMAKE_C_COMPILER /usr/bin/clang CACHE INTERNAL "")
+set(CMAKE_CXX_COMPILER /usr/bin/aarch64-linux-gnu-g++ CACHE INTERNAL "")
+#set(CMAKE_CXX_COMPILER /usr/bin/clang++ CACHE INTERNAL "")
 set(CMAKE_C_COMPILER_TARGET ${triple})
 set(CMAKE_CXX_COMPILER_TARGET ${triple})
 set(CMAKE_C_COMPILER_EXTERNAL_TOOLCHAIN /usr/lib/llvm-15)

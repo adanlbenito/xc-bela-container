@@ -1,10 +1,10 @@
 # NEEDS TO RUN WITH BELA CONNECTED TO THE HOST
-FROM debian:bullseye
+FROM debian:bookworm
 ENV DEBIAN_FRONTEND=noninteractive
 
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
-RUN echo "running on $BUILDPLATFORM, building for $TARGETPLATFORM" 
+RUN echo "running on $BUILDPLATFORM, building for $TARGETPLATFORM"
 
 ENV BELA_ROOT=/sysroot/root/Bela
 

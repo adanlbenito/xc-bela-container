@@ -3,7 +3,7 @@ source build_settings
 BBB_ADDRESS=root@$BBB_HOSTNAME
 
 # system
-rsync -rzLR --safe-links --out-format="   %n" $BBB_ADDRESS:/usr/lib/arm-linux-gnueabihf /sysroot
+rsync -rzLR --safe-links --out-format="   %n" $BBB_ADDRESS:/usr/lib/aarch64-linux-gnu/ /sysroot
 rsync -rzLR --safe-links --out-format="   %n" $BBB_ADDRESS:/usr/include /sysroot
 
 # xenomai
